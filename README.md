@@ -114,7 +114,7 @@ CodeAlpha_StudentGradeTracker/
 
 ## Screenshots
 
-> Add screenshots of your running application here before pushing to GitHub (e.g., store images in a `docs/screenshots/` folder):
+![GradeTrack Pro Application Screenshot](Screenshot%202026-12-06%20194121.png)
 
 - **Dashboard Overview:** *KPI cards, grade distribution chart, and class leaderboard*
 - **Manage Students:** *Add/Update student form with dynamic subjects and searchable directory*
