@@ -1,0 +1,28 @@
+# Compiled Java class files and build outputs
+*.class
+out/
+bin/
+build/
+target/
+
+# Local runtime data files (keep data directory via .gitkeep)
+data/*.dat
+data/*.txt
+data/*.csv
+!data/.gitkeep
+
+# IDE-specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
